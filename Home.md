@@ -1,0 +1,3 @@
+The **grbl-wall-plotter** branch seeks to extend [Grbl](https://github.com/gnea/grbl) to include support for hanging wall plotters, a type of wall-mounted drawing machine characterized by a drawing implement non-rigidly suspended between two motors using string, chain, beaded cord, timing belts or other strong, flexible, inelastic material.
+
+More information about the generalized mechanics of the types of systems supported can be found on the [Kinematics model overview](https://github.com/jasonwebb/grbl-mega-wall-plotter/wiki/Kinematic-model-overview) page.
