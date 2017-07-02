@@ -1,0 +1,1 @@
+Wall plotters generally have the same basic structure to their electronics system.
