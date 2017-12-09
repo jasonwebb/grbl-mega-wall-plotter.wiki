@@ -1,1 +1,9 @@
-Wall plotters generally have the same basic structure to their electronics system.
+---
+
+WORK IN PROGRESS
+
+---
+
+Basic requirements
+* Arduino Mega or other ATMEGA2560-based board
+* Stepper motor drivers - _RAMPS 1.4?_
