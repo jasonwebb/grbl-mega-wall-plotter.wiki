@@ -1,7 +1,7 @@
 ## Reference mechanism
 If you want to use **grbl-wall-plotter** in your project you must ensure that your design conforms to the following reference diagram:
 
-![Reference mechanism](https://github.com/jasonwebb/grbl-wall-plotter/blob/master/doc/media/wall-plotter/reference-diagram.png)
+![Reference mechanism](https://raw.githubusercontent.com/jasonwebb/grbl-mega-wall-plotter/edge/doc/media/wall-plotter/reference-diagram.png)
 
 Note that the total lengths of ``A`` and ``B`` measure from the outer edge of the appropriate pulley to the __center of the gondola__ in order to simplify calculations. You may decide that you want your drawing implement to be in a different location on the gondola, so be aware that doing so will introduce a **translation** or **offset** to the drawing that you may want to account for in CAD.
 
@@ -12,7 +12,7 @@ Also note that you can decouple the location of the stepper motors and the locat
 ## Kinematic equations
 **grbl-wall-plotter** expects that all G-code commands fed to it are in normal ``X,Y`` (Cartesian) coordinates, and will automatically convert these coordinates to line lengths using the following formulas.
 
-![Reference mechanism](https://github.com/jasonwebb/grbl-wall-plotter/blob/master/doc/media/wall-plotter/kinematic-equations.png)
+![Reference mechanism](https://raw.githubusercontent.com/jasonwebb/grbl-mega-wall-plotter/edge/doc/media/wall-plotter/kinematic-equations.png)
   
 <br>
   
