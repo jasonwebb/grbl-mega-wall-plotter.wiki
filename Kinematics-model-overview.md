@@ -1,5 +1,5 @@
 ## Reference mechanism
-If you want to use **grbl-wall-plotter** in your project you must ensure that your design conforms to the following reference diagram:
+If you want to use **grbl-mega-wall-plotter** in your project you must ensure that your design conforms to the following reference diagram:
 
 ![Reference mechanism](https://raw.githubusercontent.com/jasonwebb/grbl-mega-wall-plotter/edge/doc/media/wall-plotter/reference-diagram.png)
 
