@@ -10,7 +10,7 @@ Also note that you can decouple the location of the stepper motors and the locat
 <br>
   
 ## Kinematic equations
-**grbl-wall-plotter** expects that all G-code commands fed to it are in normal ``X,Y`` (Cartesian) coordinates, and will automatically convert these coordinates to line lengths using the following formulas.
+**grbl-mega-wall-plotter** expects that all G-code commands fed to it are in normal ``X,Y`` (Cartesian) coordinates, and will automatically convert these coordinates to line lengths using the following formulas.
 
 ![Reference mechanism](https://raw.githubusercontent.com/jasonwebb/grbl-mega-wall-plotter/edge/doc/media/wall-plotter/kinematic-equations.png)
   
